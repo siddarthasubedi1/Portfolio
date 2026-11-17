@@ -12,13 +12,21 @@ import authCover from "../assets/projects/authentication/cover.png";
 import authLogin from "../assets/projects/authentication/login.png";
 
 // Portfolio
-import portfolioCover from "../assets/projects/portfolio/cover.png";
+
 import portfolioHero from "../assets/projects/portfolio/hero.png";
 
 // Hospital Management System
 import hospitalCover from "../assets/projects/hospital/cover.png";
 import hospitalDashboard from "../assets/projects/hospital/dashboard.png";
 import hospitalHero from "../assets/projects/hospital/hero.png";
+
+//full-ecommerce
+import about from "../assets/projects/full-ecommerce/about.png"
+import cart from "../assets/projects/full-ecommerce/cart.png"
+import contact from "../assets/projects/full-ecommerce/contact.png"
+import dashboard from "../assets/projects/full-ecommerce/dashboard.png"
+import orders from "../assets/projects/full-ecommerce/orders.png"
+import product from "../assets/projects/full-ecommerce/product.png"
 
 export const projects = [
     {
@@ -192,10 +200,10 @@ export const projects = [
         description:
             "A modern portfolio showcasing projects, technical skills and development journey.",
 
-        image: portfolioCover,
+        image: portfolioHero,
 
         screenshots: [
-            portfolioCover,
+
             portfolioHero,
         ],
 
@@ -308,6 +316,75 @@ export const projects = [
         github: "https://github.com/siddarthasubedi1",
 
         demo: "https://hospital-prototype-ten.vercel.app/",
+    },
+    {
+        id: 5,
+
+        slug: "full-ecommerce-system",
+
+        featured: false,
+
+        title: "Ecommerce Website",
+
+        shortDescription:
+            "A full-stack e-commerce application built with React and Django REST Framework.",
+
+        description:
+            "The project provides an online shopping experience with product browsing, user authentication, cart management, orders, reviews, wishlists, and an administrative dashboard.",
+
+        image: about,
+
+        screenshots: [
+            cart, contact, dashboard, orders, product,
+        ],
+
+        problem:
+            "Ecommerce websites often lack user-friendly interfaces and efficient workflows, leading to administrative challenges and customer dissatisfaction.",
+
+        solution:
+            "Designed a modern e-commerce platform emphasizing projects and practical skills.",
+
+        features: [
+            "Responsive Layout",
+            "Framer Motion",
+            'crausel',
+            "User Profiles",
+            "Product Catalog",
+            "Shopping Cart",
+            "Checkout Process",
+            "Order Management",
+        ],
+
+        technologies: [
+            "Django",
+            "Django REST Framework",
+            "React",
+            "Vite",
+            "Tailwind CSS",
+
+        ],
+
+        architecture: [
+            "Reusable Components",
+            "Responsive Design",
+            "React Router Dom",
+        ],
+
+        challenges: [
+            "Responsive Layout",
+            "Animations",
+            "Performance",
+        ],
+
+        lessons: [
+            "Modern UI Design",
+            "Animations",
+            "Accessibility",
+        ],
+
+        github: "https://github.com/siddarthasubedi1",
+
+        // demo: "https://hospital-prototype-ten.vercel.app/",
     },
 ];
 
