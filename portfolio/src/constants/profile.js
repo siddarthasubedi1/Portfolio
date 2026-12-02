@@ -1,6 +1,5 @@
 import resume from "../assets/resume/resume.pdf";
-import siddartha from "../assets/images/siddartha.png";
-//import profile from "../constants/profile";
+import siddartha from "../assets/images/siddartha.jpeg";
 const profile = {
     // Personal
     name: "Siddartha Raj Subedi",

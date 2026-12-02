@@ -1,8 +1,3 @@
-import Navbar from "../components/layout/Navbar";
-import Footer from "../components/layout/Footer";
-import ScrollProgress from "../components/layout/ScrollProgress";
-import ScrollTop from "../components/layout/ScrollTop";
-
 import Hero from "../components/sections/Hero";
 import FeaturedProject from "../components/sections/FeaturedProject";
 import About from "../components/sections/About";
@@ -16,37 +11,18 @@ import Contact from "../components/sections/Contact";
 
 const Home = () => {
     return (
-        <>
-            <ScrollProgress />
-
-            <Navbar />
-
-            <main className="w-full overflow-x-hidden">
-                <Hero />
-
-                <FeaturedProject />
-
-                <About />
-
-                <Projects />
-
-                <Skills />
-
-                <WhatIBuild />
-
-                <MyJourney />
-
-                <Certificates />
-
-                <WhyHireMe />
-
-                <Contact />
-            </main>
-
-            <Footer />
-
-            <ScrollTop />
-        </>
+        <div className="w-full overflow-x-clip">
+            <Hero />
+            <FeaturedProject />
+            <About />
+            <Projects />
+            <Skills />
+            <WhatIBuild />
+            <MyJourney />
+            <Certificates />
+            <WhyHireMe />
+            <Contact />
+        </div>
     );
 };
 

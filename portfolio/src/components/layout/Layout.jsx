@@ -1,17 +1,19 @@
 import { Outlet } from "react-router-dom";
 import Navbar from "./Navbar";
+import Footer from "./Footer";
+import ScrollProgress from "./ScrollProgress";
+import ScrollTop from "./ScrollTop";
 
 const Layout = () => {
     return (
         <>
+            <ScrollProgress />
             <Navbar />
-
-            {/* Pushes page content below the fixed navbar */}
-            <div className="h-20" />
-
-            <main className="min-h-screen bg-white">
+            <div className="min-h-screen w-full overflow-x-clip">
                 <Outlet />
-            </main>
+            </div>
+            <Footer />
+            <ScrollTop />
         </>
     );
 };

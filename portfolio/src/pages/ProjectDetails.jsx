@@ -610,8 +610,8 @@ const ProjectDetails = () => {
                         justify-between
                         gap-6
                         overflow-hidden
-                        rounded-[24px]
-                        bg-slate-900
+                        rounded-3xl
+                        bg-black/20
                         px-6 py-8
                         text-center
                         sm:px-8
@@ -624,8 +624,7 @@ const ProjectDetails = () => {
                             pointer-events-none
                             absolute -right-20 -top-20
                             h-60 w-60
-                            rounded-full
-                            bg-green-500/15
+                            rounded-full                    
                             blur-[70px]
                         "
                     />
@@ -637,7 +636,7 @@ const ProjectDetails = () => {
                                 text-xs font-bold
                                 uppercase
                                 tracking-[0.16em]
-                                text-green-400
+                                text-red-600
                             "
                         >
                             Explore More
@@ -647,7 +646,7 @@ const ProjectDetails = () => {
                             className="
                                 mt-2
                                 text-xl font-bold
-                                text-white
+                                text-black
                                 sm:text-2xl
                             "
                         >
@@ -659,7 +658,7 @@ const ProjectDetails = () => {
                                 mt-2
                                 max-w-xl
                                 text-sm leading-6
-                                text-slate-300
+                                text-white/80
                             "
                         >
                             Explore the rest of my development work

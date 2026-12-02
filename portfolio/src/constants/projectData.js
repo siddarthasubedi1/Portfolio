@@ -347,7 +347,7 @@ export const projects = [
         features: [
             "Responsive Layout",
             "Framer Motion",
-            'crausel',
+            'Carousel design',
             "User Profiles",
             "Product Catalog",
             "Shopping Cart",

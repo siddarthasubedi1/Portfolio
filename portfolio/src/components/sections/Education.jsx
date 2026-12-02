@@ -1,122 +1,70 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Calendar, MapPin } from "lucide-react";
+import { CalendarDays, GraduationCap, MapPin } from "lucide-react";
 
 const Education = () => {
+    const technologies = [
+        "Python", "React", "Django", "REST APIs",
+        "Tailwind CSS", "PostgreSQL", "Git", "Vercel",
+    ];
+
     return (
-        <section
-            id="education"
-            className="scroll-mt-32 bg-[#070B1A] py-24 text-white"
-        >
-            <div className="mx-auto max-w-7xl px-6">
-
-                {/* Heading */}
+        <section id="education" className="scroll-mt-28 bg-[#f7f9f7] py-20 sm:py-24 lg:py-28">
+            <div className="container-custom">
                 <motion.div
-                    initial={{ opacity: 0, y: 40 }}
+                    initial={{ opacity: 0, y: 22 }}
                     whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.7 }}
+                    transition={{ duration: 0.55 }}
                     viewport={{ once: true }}
-                    className="mb-16 text-center"
+                    className="mx-auto mb-12 max-w-3xl text-center"
                 >
-                    <span className="rounded-full border border-violet-500/20 bg-violet-500/10 px-4 py-2 text-sm font-semibold uppercase tracking-[3px] text-violet-400">
-                        Education
-                    </span>
-
-                    <h2 className="mt-6 text-4xl font-bold lg:text-5xl">
-                        My Academic Journey
-                    </h2>
-
-                    <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-400">
-                        My education has given me a strong foundation in software
-                        engineering while I continue improving my practical skills
-                        through projects and self-learning.
+                    <span className="section-badge">Education</span>
+                    <h2 className="section-title">My academic journey</h2>
+                    <p className="section-description">
+                        My education gives me a foundation in computing and software engineering, while practical projects help me turn that knowledge into useful applications.
                     </p>
                 </motion.div>
 
-                {/* Card */}
-                <motion.div
-                    initial={{ opacity: 0, y: 40 }}
+                <motion.article
+                    initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.7 }}
+                    transition={{ duration: 0.55 }}
                     viewport={{ once: true }}
-                    className="rounded-3xl border border-slate-800 bg-[#0B1220] p-10 shadow-xl"
+                    className="mx-auto max-w-5xl rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_16px_50px_rgba(15,23,42,0.045)] sm:p-9 lg:p-10"
                 >
-                    <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
-
-                        {/* Left */}
-                        <div className="flex gap-5">
-
-                            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-violet-500/10 text-violet-400">
-                                <GraduationCap size={32} />
-                            </div>
-
+                    <div className="flex flex-col gap-7 md:flex-row md:items-start md:justify-between">
+                        <div className="flex items-start gap-4 sm:gap-5">
+                            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700 sm:h-14 sm:w-14">
+                                <GraduationCap size={27} />
+                            </span>
                             <div>
-
-                                <h3 className="text-3xl font-bold">
+                                <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700">Undergraduate degree</p>
+                                <h3 className="mt-2 text-xl font-bold leading-snug tracking-tight text-slate-900 sm:text-2xl">
                                     BSc (Hons) Computer System Engineering
                                 </h3>
-
-                                <p className="mt-3 text-lg text-violet-400">
-                                    ISMT College, Nepal
+                                <p className="mt-2 text-base font-semibold text-slate-700">ISMT College, Nepal</p>
+                                <p className="mt-2 max-w-xl text-sm leading-7 text-slate-500">
+                                    Affiliated with the University of Sunderland, United Kingdom.
                                 </p>
-
-                                <p className="mt-3 leading-8 text-slate-400">
-                                    Affiliated with the University of Sunderland,
-                                    United Kingdom.
-                                </p>
-
                             </div>
-
                         </div>
 
-                        {/* Right */}
-                        <div className="space-y-4">
-
-                            <div className="flex items-center gap-3 text-slate-400">
-                                <Calendar size={18} />
-                                <span>Currently Pursuing (Second Year)</span>
-                            </div>
-
-                            <div className="flex items-center gap-3 text-slate-400">
-                                <MapPin size={18} />
-                                <span>Pokhara, Nepal</span>
-                            </div>
-
+                        <div className="flex flex-col gap-3 rounded-2xl bg-slate-50 p-4 text-sm text-slate-600 md:min-w-52">
+                            <span className="flex items-center gap-2"><CalendarDays size={16} className="text-emerald-700" /> Currently pursuing</span>
+                            <span className="flex items-center gap-2"><MapPin size={16} className="text-emerald-700" /> Pokhara, Nepal</span>
                         </div>
-
                     </div>
 
-                    {/* Subjects */}
-                    <div className="mt-10">
-
-                        <h4 className="mb-5 text-xl font-semibold">
-                            Relevant Technologies
-                        </h4>
-
-                        <div className="flex flex-wrap gap-3">
-
-                            {[
-                                "Python",
-                                "React",
-                                "Django",
-                                "REST APIs",
-                                "Tailwind CSS",
-                                "PostgreSQL",
-                                "Git",
-                                "Vercel",
-                            ].map((item) => (
-                                <span
-                                    key={item}
-                                    className="rounded-full border border-violet-500/20 bg-violet-500/10 px-4 py-2 text-sm text-violet-300"
-                                >
-                                    {item}
+                    <div className="mt-8 border-t border-slate-100 pt-7">
+                        <h4 className="text-sm font-bold text-slate-900">Relevant technologies</h4>
+                        <div className="mt-4 flex flex-wrap gap-2">
+                            {technologies.map((technology) => (
+                                <span key={technology} className="rounded-full border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-600">
+                                    {technology}
                                 </span>
                             ))}
-
                         </div>
-
                     </div>
-                </motion.div>
-
+                </motion.article>
             </div>
         </section>
     );
